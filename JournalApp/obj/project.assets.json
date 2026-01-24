@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Mahonry Munoz\\OneDrive\\Desktop\\BYU\\Programming with Functions\\journal\\Journal\\JournalApp\\JournalApp.csproj",
+      "projectUniqueName": "C:\\Users\\Mahonry Munoz\\OneDrive\\Desktop\\BYU\\block 6\\Programming with Classes\\cse210-hw\\week02\\Journal\\JournalApp\\JournalApp.csproj",
       "projectName": "JournalApp",
-      "projectPath": "C:\\Users\\Mahonry Munoz\\OneDrive\\Desktop\\BYU\\Programming with Functions\\journal\\Journal\\JournalApp\\JournalApp.csproj",
+      "projectPath": "C:\\Users\\Mahonry Munoz\\OneDrive\\Desktop\\BYU\\block 6\\Programming with Classes\\cse210-hw\\week02\\Journal\\JournalApp\\JournalApp.csproj",
       "packagesPath": "C:\\Users\\Mahonry Munoz\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Mahonry Munoz\\OneDrive\\Desktop\\BYU\\Programming with Functions\\journal\\Journal\\JournalApp\\obj\\",
+      "outputPath": "C:\\Users\\Mahonry Munoz\\OneDrive\\Desktop\\BYU\\block 6\\Programming with Classes\\cse210-hw\\week02\\Journal\\JournalApp\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Mahonry Munoz\\AppData\\Roaming\\NuGet\\NuGet.Config"

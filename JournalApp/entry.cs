@@ -13,7 +13,7 @@ public class Entry
 
     public string GetFormattedEntry()
     {
-        return $"Date: {Date}\nPrompt: {Prompt}\nResponse: {Response}\n";
+        return $"Date:  {Date}\nPrompt: {Prompt}\nResponse: {Response}\n";
     }
 
     public string ToFileFormat()
